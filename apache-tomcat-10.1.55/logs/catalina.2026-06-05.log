@@ -1,0 +1,165 @@
+05-Jun-2026 12:30:13.875 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/10.1.55
+05-Jun-2026 12:30:13.879 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          May 5 2026 13:33:02 UTC
+05-Jun-2026 12:30:13.881 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 10.1.55.0
+05-Jun-2026 12:30:13.881 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 11
+05-Jun-2026 12:30:13.882 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            10.0
+05-Jun-2026 12:30:13.882 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+05-Jun-2026 12:30:13.882 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             C:\Program Files\jdk-26.0.1
+05-Jun-2026 12:30:13.883 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           26.0.1+8-34
+05-Jun-2026 12:30:13.884 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Oracle Corporation
+05-Jun-2026 12:30:13.885 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         C:\Users\callm\OneDrive\Desktop\OnlineBankingSystem\apache-tomcat-10.1.55
+05-Jun-2026 12:30:13.885 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         C:\Users\callm\OneDrive\Desktop\OnlineBankingSystem\apache-tomcat-10.1.55
+05-Jun-2026 12:30:13.910 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=C:\Users\callm\OneDrive\Desktop\OnlineBankingSystem\apache-tomcat-10.1.55\conf\logging.properties
+05-Jun-2026 12:30:13.910 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+05-Jun-2026 12:30:13.911 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+05-Jun-2026 12:30:13.911 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+05-Jun-2026 12:30:13.911 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.io.useCanonCaches=false
+05-Jun-2026 12:30:13.912 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+05-Jun-2026 12:30:13.912 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang.reflect=ALL-UNNAMED
+05-Jun-2026 12:30:13.912 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+05-Jun-2026 12:30:13.913 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+05-Jun-2026 12:30:13.913 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+05-Jun-2026 12:30:13.913 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+05-Jun-2026 12:30:13.914 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=C:\Users\callm\OneDrive\Desktop\OnlineBankingSystem\apache-tomcat-10.1.55
+05-Jun-2026 12:30:13.914 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=C:\Users\callm\OneDrive\Desktop\OnlineBankingSystem\apache-tomcat-10.1.55
+05-Jun-2026 12:30:13.914 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=C:\Users\callm\OneDrive\Desktop\OnlineBankingSystem\apache-tomcat-10.1.55\temp
+05-Jun-2026 12:30:17.879 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent Loaded Apache Tomcat Native library [2.0.14] using APR version [1.7.6].
+05-Jun-2026 12:30:17.895 INFO [main] org.apache.catalina.core.AprLifecycleListener.initializeSSL OpenSSL successfully initialized [OpenSSL 3.5.5 27 Jan 2026]
+05-Jun-2026 12:30:18.416 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8080"]
+05-Jun-2026 12:30:18.466 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [4886] milliseconds
+05-Jun-2026 12:30:18.586 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+05-Jun-2026 12:30:18.586 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/10.1.55]
+05-Jun-2026 12:30:18.607 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\callm\OneDrive\Desktop\OnlineBankingSystem\apache-tomcat-10.1.55\webapps\docs]
+05-Jun-2026 12:30:19.237 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\callm\OneDrive\Desktop\OnlineBankingSystem\apache-tomcat-10.1.55\webapps\docs] has finished in [626] ms
+05-Jun-2026 12:30:19.238 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\callm\OneDrive\Desktop\OnlineBankingSystem\apache-tomcat-10.1.55\webapps\examples]
+05-Jun-2026 12:30:20.500 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\callm\OneDrive\Desktop\OnlineBankingSystem\apache-tomcat-10.1.55\webapps\examples] has finished in [1,263] ms
+05-Jun-2026 12:30:20.503 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\callm\OneDrive\Desktop\OnlineBankingSystem\apache-tomcat-10.1.55\webapps\host-manager]
+05-Jun-2026 12:30:20.616 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\callm\OneDrive\Desktop\OnlineBankingSystem\apache-tomcat-10.1.55\webapps\host-manager] has finished in [114] ms
+05-Jun-2026 12:30:20.618 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\callm\OneDrive\Desktop\OnlineBankingSystem\apache-tomcat-10.1.55\webapps\manager]
+05-Jun-2026 12:30:20.737 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\callm\OneDrive\Desktop\OnlineBankingSystem\apache-tomcat-10.1.55\webapps\manager] has finished in [119] ms
+05-Jun-2026 12:30:20.738 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\callm\OneDrive\Desktop\OnlineBankingSystem\apache-tomcat-10.1.55\webapps\ROOT]
+05-Jun-2026 12:30:20.827 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\callm\OneDrive\Desktop\OnlineBankingSystem\apache-tomcat-10.1.55\webapps\ROOT] has finished in [89] ms
+05-Jun-2026 12:30:20.840 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+05-Jun-2026 12:30:20.910 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [2438] milliseconds
+05-Jun-2026 12:37:14.326 INFO [Catalina-utility-2] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\callm\OneDrive\Desktop\OnlineBankingSystem\apache-tomcat-10.1.55\webapps\New folder]
+05-Jun-2026 12:37:14.533 INFO [Catalina-utility-2] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\callm\OneDrive\Desktop\OnlineBankingSystem\apache-tomcat-10.1.55\webapps\New folder] has finished in [206] ms
+05-Jun-2026 12:37:35.181 INFO [Catalina-utility-2] org.apache.catalina.startup.HostConfig.undeploy Undeploying context [/New folder]
+05-Jun-2026 12:37:35.552 INFO [Catalina-utility-2] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\callm\OneDrive\Desktop\OnlineBankingSystem\apache-tomcat-10.1.55\webapps\OnlineBanking]
+05-Jun-2026 12:37:36.529 INFO [Catalina-utility-2] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\callm\OneDrive\Desktop\OnlineBankingSystem\apache-tomcat-10.1.55\webapps\OnlineBanking] has finished in [980] ms
+05-Jun-2026 20:23:31.356 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/10.1.55
+05-Jun-2026 20:23:31.362 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          May 5 2026 13:33:02 UTC
+05-Jun-2026 20:23:31.363 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 10.1.55.0
+05-Jun-2026 20:23:31.363 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 11
+05-Jun-2026 20:23:31.364 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            10.0
+05-Jun-2026 20:23:31.364 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+05-Jun-2026 20:23:31.365 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             C:\Program Files\jdk-26.0.1
+05-Jun-2026 20:23:31.366 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           26.0.1+8-34
+05-Jun-2026 20:23:31.366 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Oracle Corporation
+05-Jun-2026 20:23:31.367 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         C:\Users\callm\OneDrive\Desktop\OnlineBankingSystem\apache-tomcat-10.1.55
+05-Jun-2026 20:23:31.367 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         C:\Users\callm\OneDrive\Desktop\OnlineBankingSystem\apache-tomcat-10.1.55
+05-Jun-2026 20:23:31.384 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=C:\Users\callm\OneDrive\Desktop\OnlineBankingSystem\apache-tomcat-10.1.55\conf\logging.properties
+05-Jun-2026 20:23:31.385 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+05-Jun-2026 20:23:31.385 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+05-Jun-2026 20:23:31.385 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+05-Jun-2026 20:23:31.386 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.io.useCanonCaches=false
+05-Jun-2026 20:23:31.386 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+05-Jun-2026 20:23:31.386 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang.reflect=ALL-UNNAMED
+05-Jun-2026 20:23:31.386 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+05-Jun-2026 20:23:31.386 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+05-Jun-2026 20:23:31.387 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+05-Jun-2026 20:23:31.387 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+05-Jun-2026 20:23:31.387 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=C:\Users\callm\OneDrive\Desktop\OnlineBankingSystem\apache-tomcat-10.1.55
+05-Jun-2026 20:23:31.387 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=C:\Users\callm\OneDrive\Desktop\OnlineBankingSystem\apache-tomcat-10.1.55
+05-Jun-2026 20:23:31.387 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=C:\Users\callm\OneDrive\Desktop\OnlineBankingSystem\apache-tomcat-10.1.55\temp
+05-Jun-2026 20:23:31.395 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent Loaded Apache Tomcat Native library [2.0.14] using APR version [1.7.6].
+05-Jun-2026 20:23:31.419 INFO [main] org.apache.catalina.core.AprLifecycleListener.initializeSSL OpenSSL successfully initialized [OpenSSL 3.5.5 27 Jan 2026]
+05-Jun-2026 20:23:31.645 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8080"]
+05-Jun-2026 20:23:31.668 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [555] milliseconds
+05-Jun-2026 20:23:31.702 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+05-Jun-2026 20:23:31.703 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/10.1.55]
+05-Jun-2026 20:23:31.712 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\callm\OneDrive\Desktop\OnlineBankingSystem\apache-tomcat-10.1.55\webapps\docs]
+05-Jun-2026 20:23:32.015 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\callm\OneDrive\Desktop\OnlineBankingSystem\apache-tomcat-10.1.55\webapps\docs] has finished in [299] ms
+05-Jun-2026 20:23:32.015 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\callm\OneDrive\Desktop\OnlineBankingSystem\apache-tomcat-10.1.55\webapps\examples]
+05-Jun-2026 20:23:32.717 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\callm\OneDrive\Desktop\OnlineBankingSystem\apache-tomcat-10.1.55\webapps\examples] has finished in [702] ms
+05-Jun-2026 20:23:32.718 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\callm\OneDrive\Desktop\OnlineBankingSystem\apache-tomcat-10.1.55\webapps\host-manager]
+05-Jun-2026 20:23:32.766 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\callm\OneDrive\Desktop\OnlineBankingSystem\apache-tomcat-10.1.55\webapps\host-manager] has finished in [48] ms
+05-Jun-2026 20:23:32.767 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\callm\OneDrive\Desktop\OnlineBankingSystem\apache-tomcat-10.1.55\webapps\manager]
+05-Jun-2026 20:23:32.799 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\callm\OneDrive\Desktop\OnlineBankingSystem\apache-tomcat-10.1.55\webapps\manager] has finished in [32] ms
+05-Jun-2026 20:23:32.799 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\callm\OneDrive\Desktop\OnlineBankingSystem\apache-tomcat-10.1.55\webapps\OnlineBanking]
+05-Jun-2026 20:23:32.826 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\callm\OneDrive\Desktop\OnlineBankingSystem\apache-tomcat-10.1.55\webapps\OnlineBanking] has finished in [27] ms
+05-Jun-2026 20:23:32.827 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\callm\OneDrive\Desktop\OnlineBankingSystem\apache-tomcat-10.1.55\webapps\ROOT]
+05-Jun-2026 20:23:32.847 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\callm\OneDrive\Desktop\OnlineBankingSystem\apache-tomcat-10.1.55\webapps\ROOT] has finished in [20] ms
+05-Jun-2026 20:23:32.850 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+05-Jun-2026 20:23:32.871 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [1201] milliseconds
+05-Jun-2026 20:38:04.967 INFO [Catalina-utility-1] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\callm\OneDrive\Desktop\OnlineBankingSystem\apache-tomcat-10.1.55\webapps\New folder]
+05-Jun-2026 20:38:05.099 INFO [Catalina-utility-1] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\callm\OneDrive\Desktop\OnlineBankingSystem\apache-tomcat-10.1.55\webapps\New folder] has finished in [133] ms
+05-Jun-2026 20:44:05.960 INFO [Catalina-utility-2] org.apache.catalina.startup.HostConfig.reload Reloading context [/OnlineBanking]
+05-Jun-2026 20:44:05.960 INFO [Catalina-utility-2] org.apache.catalina.core.StandardContext.reload Reloading Context with name [/OnlineBanking] has started
+05-Jun-2026 20:44:06.100 INFO [Catalina-utility-2] org.apache.catalina.core.StandardContext.reload Reloading Context with name [/OnlineBanking] is completed
+05-Jun-2026 20:54:40.948 SEVERE [main] org.apache.catalina.startup.Catalina.stopServer Could not contact [localhost:8005] (base port [8005] and offset [0]). Tomcat may not be running.
+05-Jun-2026 20:54:40.951 SEVERE [main] org.apache.catalina.startup.Catalina.stopServer Error stopping Catalina
+	java.net.ConnectException: Connection refused: connect
+		at java.base/sun.nio.ch.Net.connect0(Native Method)
+		at java.base/sun.nio.ch.Net.connect(Net.java:549)
+		at java.base/sun.nio.ch.Net.connect(Net.java:538)
+		at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:590)
+		at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:284)
+		at java.base/java.net.Socket.connect(Socket.java:668)
+		at java.base/java.net.Socket.connect(Socket.java:598)
+		at java.base/java.net.Socket.<init>(Socket.java:464)
+		at java.base/java.net.Socket.<init>(Socket.java:276)
+		at org.apache.catalina.startup.Catalina.stopServer(Catalina.java:654)
+		at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+		at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+		at org.apache.catalina.startup.Bootstrap.stopServer(Bootstrap.java:390)
+		at org.apache.catalina.startup.Bootstrap.main(Bootstrap.java:479)
+05-Jun-2026 20:54:54.364 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/10.1.55
+05-Jun-2026 20:54:54.366 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          May 5 2026 13:33:02 UTC
+05-Jun-2026 20:54:54.367 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 10.1.55.0
+05-Jun-2026 20:54:54.367 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 11
+05-Jun-2026 20:54:54.367 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            10.0
+05-Jun-2026 20:54:54.368 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+05-Jun-2026 20:54:54.368 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             C:\Program Files\jdk-26.0.1
+05-Jun-2026 20:54:54.368 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           26.0.1+8-34
+05-Jun-2026 20:54:54.368 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Oracle Corporation
+05-Jun-2026 20:54:54.368 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         C:\Users\callm\OneDrive\Desktop\OnlineBankingSystem\apache-tomcat-10.1.55
+05-Jun-2026 20:54:54.368 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         C:\Users\callm\OneDrive\Desktop\OnlineBankingSystem\apache-tomcat-10.1.55
+05-Jun-2026 20:54:54.378 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=C:\Users\callm\OneDrive\Desktop\OnlineBankingSystem\apache-tomcat-10.1.55\conf\logging.properties
+05-Jun-2026 20:54:54.378 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+05-Jun-2026 20:54:54.378 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+05-Jun-2026 20:54:54.378 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+05-Jun-2026 20:54:54.380 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.io.useCanonCaches=false
+05-Jun-2026 20:54:54.380 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+05-Jun-2026 20:54:54.380 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang.reflect=ALL-UNNAMED
+05-Jun-2026 20:54:54.380 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+05-Jun-2026 20:54:54.380 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+05-Jun-2026 20:54:54.381 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+05-Jun-2026 20:54:54.381 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+05-Jun-2026 20:54:54.381 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=C:\Users\callm\OneDrive\Desktop\OnlineBankingSystem\apache-tomcat-10.1.55
+05-Jun-2026 20:54:54.381 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=C:\Users\callm\OneDrive\Desktop\OnlineBankingSystem\apache-tomcat-10.1.55
+05-Jun-2026 20:54:54.381 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=C:\Users\callm\OneDrive\Desktop\OnlineBankingSystem\apache-tomcat-10.1.55\temp
+05-Jun-2026 20:54:54.390 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent Loaded Apache Tomcat Native library [2.0.14] using APR version [1.7.6].
+05-Jun-2026 20:54:54.416 INFO [main] org.apache.catalina.core.AprLifecycleListener.initializeSSL OpenSSL successfully initialized [OpenSSL 3.5.5 27 Jan 2026]
+05-Jun-2026 20:54:54.632 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8080"]
+05-Jun-2026 20:54:54.651 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [430] milliseconds
+05-Jun-2026 20:54:54.688 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+05-Jun-2026 20:54:54.689 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/10.1.55]
+05-Jun-2026 20:54:54.696 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\callm\OneDrive\Desktop\OnlineBankingSystem\apache-tomcat-10.1.55\webapps\docs]
+05-Jun-2026 20:54:54.968 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\callm\OneDrive\Desktop\OnlineBankingSystem\apache-tomcat-10.1.55\webapps\docs] has finished in [269] ms
+05-Jun-2026 20:54:54.968 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\callm\OneDrive\Desktop\OnlineBankingSystem\apache-tomcat-10.1.55\webapps\examples]
+05-Jun-2026 20:54:55.379 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\callm\OneDrive\Desktop\OnlineBankingSystem\apache-tomcat-10.1.55\webapps\examples] has finished in [411] ms
+05-Jun-2026 20:54:55.380 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\callm\OneDrive\Desktop\OnlineBankingSystem\apache-tomcat-10.1.55\webapps\host-manager]
+05-Jun-2026 20:54:55.419 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\callm\OneDrive\Desktop\OnlineBankingSystem\apache-tomcat-10.1.55\webapps\host-manager] has finished in [39] ms
+05-Jun-2026 20:54:55.419 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\callm\OneDrive\Desktop\OnlineBankingSystem\apache-tomcat-10.1.55\webapps\manager]
+05-Jun-2026 20:54:55.446 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\callm\OneDrive\Desktop\OnlineBankingSystem\apache-tomcat-10.1.55\webapps\manager] has finished in [27] ms
+05-Jun-2026 20:54:55.447 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\callm\OneDrive\Desktop\OnlineBankingSystem\apache-tomcat-10.1.55\webapps\New folder]
+05-Jun-2026 20:54:55.472 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\callm\OneDrive\Desktop\OnlineBankingSystem\apache-tomcat-10.1.55\webapps\New folder] has finished in [25] ms
+05-Jun-2026 20:54:55.473 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\callm\OneDrive\Desktop\OnlineBankingSystem\apache-tomcat-10.1.55\webapps\OnlineBanking]
+05-Jun-2026 20:54:55.499 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\callm\OneDrive\Desktop\OnlineBankingSystem\apache-tomcat-10.1.55\webapps\OnlineBanking] has finished in [26] ms
+05-Jun-2026 20:54:55.500 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\callm\OneDrive\Desktop\OnlineBankingSystem\apache-tomcat-10.1.55\webapps\ROOT]
+05-Jun-2026 20:54:55.520 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\callm\OneDrive\Desktop\OnlineBankingSystem\apache-tomcat-10.1.55\webapps\ROOT] has finished in [20] ms
+05-Jun-2026 20:54:55.523 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+05-Jun-2026 20:54:55.547 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [894] milliseconds
+05-Jun-2026 21:02:06.617 INFO [Catalina-utility-2] org.apache.catalina.startup.HostConfig.reload Reloading context [/OnlineBanking]
+05-Jun-2026 21:02:06.618 INFO [Catalina-utility-2] org.apache.catalina.core.StandardContext.reload Reloading Context with name [/OnlineBanking] has started
+05-Jun-2026 21:02:06.732 INFO [Catalina-utility-2] org.apache.catalina.core.StandardContext.reload Reloading Context with name [/OnlineBanking] is completed
